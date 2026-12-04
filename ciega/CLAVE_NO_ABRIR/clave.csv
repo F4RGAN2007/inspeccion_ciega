@@ -1,0 +1,131 @@
+﻿panel,vista,resolucion,par_id,grupo_idx,clase,img_a,img_b,peso_a,peso_b,cual_es_X,cual_es_Y,es_repetido,intercambiado,par_repetido_de,semilla
+panel_001,AP,224,AP_224_016,15,No Lung Opacity / Not Normal,e3cb6f09-9cef-4faf-a8d8-58a51d657cd0,e044346f-eaa2-4bce-a924-e02e1b003c18,0.51,0.49,baricentro,euclidiano,False,False,,20261207
+panel_002,PA,64,PA_64_006,5,Lung Opacity,e77e8d88-11e5-4d15-8dfb-abcd5c09c9f0,1d7876e7-2229-41a4-b6f5-0ead284ed611,0.79,0.21,baricentro,euclidiano,False,False,,20261207
+panel_003,AP,64,AP_64_021,20,Normal,5d891e1c-08bc-4def-a56d-5748cbdc6d34,ce400bab-2f5f-4ae6-9a1d-8fbc6db63395,0.59,0.41,baricentro,euclidiano,False,False,,20261207
+panel_004,PA,224,PA_224_017,16,No Lung Opacity / Not Normal,0c7f863b-b14d-4a57-880a-a7d75c00ac7d,0c1badbd-7eb5-4537-ac84-963021a9f23e,0.76,0.24,baricentro,euclidiano,False,False,,20261207
+panel_005,PA,224,PA_224_003,2,Lung Opacity,c33d14fe-bae6-458c-b6d8-b36fce161298,1839045f-af6a-430b-8771-c984f87799b0,0.66,0.34,euclidiano,baricentro,False,False,,20261207
+panel_006,AP,64,AP_64_022,21,Normal,7e88c697-f7b9-47ac-a4b5-412eb9a11253,bd59abda-3e57-4be0-9140-22c8f6de8c3c,0.71,0.29,euclidiano,baricentro,False,False,,20261207
+panel_007,PA,64,PA_64_020,19,No Lung Opacity / Not Normal,4f6057bf-0b7d-4f54-bd6b-7dc5e2506ced,5342f3b9-cb1f-498d-8974-8b771e359b7e,0.43,0.57,euclidiano,baricentro,False,False,,20261207
+panel_008,AP,224,AP_224_025,24,Normal,9fa50949-d641-4a97-b205-72f750a0b651,3fed70c7-62b7-415b-8d16-696b59b0e4ec,0.25,0.75,baricentro,euclidiano,False,False,,20261207
+panel_009,AP,224,AP_224_030,29,Normal,3f5b6009-5a85-4778-85e2-c7579e00d1f2,3fed70c7-62b7-415b-8d16-696b59b0e4ec,0.59,0.41,baricentro,euclidiano,False,False,,20261207
+panel_010,PA,224,PA_224_007,6,Lung Opacity,240d4da6-3775-4515-b884-d67bccc47496,be1a004a-5911-4b0f-a431-bf909eed1e60,0.77,0.23,baricentro,euclidiano,False,False,,20261207
+panel_011,PA,224,PA_224_021,20,Normal,5fa666d0-e617-46a3-b46b-1e7dfe13cac9,aaf2b2bf-1be7-4247-94d4-d899da6c263c,0.59,0.41,euclidiano,baricentro,False,False,,20261207
+panel_012,PA,224,PA_224_008,7,Lung Opacity,e6237a2c-514c-477b-8e79-727ebb9436a3,b7bee95b-ea79-46de-ac78-94ff8328a274,0.68,0.32,euclidiano,baricentro,False,False,,20261207
+panel_013,PA,224,PA_224_012,11,No Lung Opacity / Not Normal,0b63ee7f-9715-4a4a-a892-2ea49adbed2e,561d7cbc-240e-4c5a-874b-0cc07cadefff,0.59,0.41,euclidiano,baricentro,False,False,,20261207
+panel_014,AP,224,AP_224_017,16,No Lung Opacity / Not Normal,579cf15d-2b88-48f4-a4b1-f851194359d3,422d2b91-c81a-4fd3-bd66-058c608a8917,0.76,0.24,baricentro,euclidiano,False,False,,20261207
+panel_015,PA,224,PA_224_002,1,Lung Opacity,e6237a2c-514c-477b-8e79-727ebb9436a3,30d44656-0af9-4870-b43c-f83de6cd8f2e,0.3,0.7,baricentro,euclidiano,False,False,,20261207
+panel_016,AP,224,AP_224_014,13,No Lung Opacity / Not Normal,5cd6aa0a-1681-4b75-bd21-407ca3fb5229,5f857718-2349-4de0-a0a7-610865c9be52,0.63,0.37,euclidiano,baricentro,False,False,,20261207
+panel_017,PA,64,PA_64_003,2,Lung Opacity,c33d14fe-bae6-458c-b6d8-b36fce161298,1839045f-af6a-430b-8771-c984f87799b0,0.66,0.34,euclidiano,baricentro,False,False,,20261207
+panel_018,AP,224,AP_224_005,4,Lung Opacity,fef7b294-017c-4491-9e57-119086855785,664cb381-ccdf-4c19-8a86-a664d402221c,0.43,0.57,baricentro,euclidiano,False,False,,20261207
+panel_019,AP,224,AP_224_028,27,Normal,ff47d677-c81f-4847-900b-a2cb12e06c3b,7e88c697-f7b9-47ac-a4b5-412eb9a11253,0.69,0.31,baricentro,euclidiano,False,False,,20261207
+panel_020,AP,224,AP_224_008,7,Lung Opacity,d3d0536b-d0e8-4e2a-a803-03c7d42d454d,73d61528-0457-4796-9ccf-6d23f76bdd73,0.68,0.32,euclidiano,baricentro,False,False,,20261207
+panel_021,PA,224,PA_224_027,26,Normal,0623ea89-c89c-4743-b492-55e398de4c9b,7778b60b-88d8-4abd-bd64-98aee6add0ef,0.64,0.36,baricentro,euclidiano,False,False,,20261207
+panel_022,PA,64,PA_64_022,21,Normal,79d6e398-6ee6-4c5a-b924-a082d3c1cce9,91a1fcf4-0f60-4f78-a54d-9ed780eef3a3,0.71,0.29,baricentro,euclidiano,False,False,,20261207
+panel_023,AP,224,AP_224_029,28,Normal,0523a43b-64f4-4ffb-81dd-1e6be8009178,bd59abda-3e57-4be0-9140-22c8f6de8c3c,0.22,0.78,baricentro,euclidiano,False,False,,20261207
+panel_024,AP,64,AP_64_026,25,Normal,e4c7e8b1-c421-4360-9874-a12c70a95a76,ff47d677-c81f-4847-900b-a2cb12e06c3b,0.71,0.29,baricentro,euclidiano,False,False,,20261207
+panel_025,AP,224,AP_224_015,14,No Lung Opacity / Not Normal,d44a5752-b879-421a-9a0b-1df0a238db7f,ca188066-2e01-4ca4-8741-5d85b564e7d4,0.74,0.26,euclidiano,baricentro,True,True,AP_224_015,20261207
+panel_026,PA,224,PA_224_014,13,No Lung Opacity / Not Normal,4f6057bf-0b7d-4f54-bd6b-7dc5e2506ced,5342f3b9-cb1f-498d-8974-8b771e359b7e,0.63,0.37,baricentro,euclidiano,False,False,,20261207
+panel_027,AP,224,AP_224_010,9,Lung Opacity,27205fb6-5f28-4fc5-a9d8-c6748b97f4f7,38ead95b-c698-4cef-bec8-3f95005484c3,0.33,0.67,euclidiano,baricentro,False,False,,20261207
+panel_028,PA,224,PA_224_029,28,Normal,0623ea89-c89c-4743-b492-55e398de4c9b,91a1fcf4-0f60-4f78-a54d-9ed780eef3a3,0.22,0.78,euclidiano,baricentro,False,False,,20261207
+panel_029,AP,64,AP_64_020,19,No Lung Opacity / Not Normal,5cd6aa0a-1681-4b75-bd21-407ca3fb5229,5f857718-2349-4de0-a0a7-610865c9be52,0.43,0.57,baricentro,euclidiano,False,False,,20261207
+panel_030,PA,224,PA_224_022,21,Normal,79d6e398-6ee6-4c5a-b924-a082d3c1cce9,91a1fcf4-0f60-4f78-a54d-9ed780eef3a3,0.71,0.29,baricentro,euclidiano,False,False,,20261207
+panel_031,AP,224,AP_224_003,2,Lung Opacity,bfb26523-d1cf-4876-8ca7-23f7050a6f76,0ac2fb38-efab-454a-971e-d8349b8ad28d,0.66,0.34,baricentro,euclidiano,True,True,AP_224_003,20261207
+panel_032,AP,64,AP_64_008,7,Lung Opacity,d3d0536b-d0e8-4e2a-a803-03c7d42d454d,73d61528-0457-4796-9ccf-6d23f76bdd73,0.68,0.32,baricentro,euclidiano,False,False,,20261207
+panel_033,AP,224,AP_224_003,2,Lung Opacity,bfb26523-d1cf-4876-8ca7-23f7050a6f76,0ac2fb38-efab-454a-971e-d8349b8ad28d,0.66,0.34,euclidiano,baricentro,False,False,,20261207
+panel_034,PA,64,PA_64_027,26,Normal,0623ea89-c89c-4743-b492-55e398de4c9b,7778b60b-88d8-4abd-bd64-98aee6add0ef,0.64,0.36,baricentro,euclidiano,False,False,,20261207
+panel_035,AP,224,AP_224_012,11,No Lung Opacity / Not Normal,0e9d2259-5faa-4000-969c-f4d25d4eed0d,8c9505df-3aea-4fa0-a21d-333430e31882,0.59,0.41,euclidiano,baricentro,False,False,,20261207
+panel_036,PA,224,PA_224_012,11,No Lung Opacity / Not Normal,0b63ee7f-9715-4a4a-a892-2ea49adbed2e,561d7cbc-240e-4c5a-874b-0cc07cadefff,0.59,0.41,baricentro,euclidiano,True,True,PA_224_012,20261207
+panel_037,AP,224,AP_224_024,23,Normal,d96f6c0c-2935-454c-9722-bca2ec4b2b4e,d9b76cc0-f23b-4a92-8cba-08627b829b87,0.21,0.79,euclidiano,baricentro,False,False,,20261207
+panel_038,PA,64,PA_64_012,11,No Lung Opacity / Not Normal,0b63ee7f-9715-4a4a-a892-2ea49adbed2e,561d7cbc-240e-4c5a-874b-0cc07cadefff,0.59,0.41,euclidiano,baricentro,False,False,,20261207
+panel_039,AP,224,AP_224_006,5,Lung Opacity,ed09e414-bcdd-4342-aab8-3b286a54facf,0bd68d89-6a56-4b5e-b2f5-1be2d3665f97,0.79,0.21,euclidiano,baricentro,False,False,,20261207
+panel_040,PA,64,PA_64_021,20,Normal,5fa666d0-e617-46a3-b46b-1e7dfe13cac9,aaf2b2bf-1be7-4247-94d4-d899da6c263c,0.59,0.41,baricentro,euclidiano,False,False,,20261207
+panel_041,PA,64,PA_64_013,12,No Lung Opacity / Not Normal,a3a3ff82-f299-42de-9807-c5272ba6ef9f,ae7c9cc5-a94c-4ba4-8818-da6237ef8945,0.69,0.31,baricentro,euclidiano,False,False,,20261207
+panel_042,AP,64,AP_64_024,23,Normal,d96f6c0c-2935-454c-9722-bca2ec4b2b4e,d9b76cc0-f23b-4a92-8cba-08627b829b87,0.21,0.79,baricentro,euclidiano,False,False,,20261207
+panel_043,AP,64,AP_64_027,26,Normal,0523a43b-64f4-4ffb-81dd-1e6be8009178,68f722e5-6b7c-44f9-9224-079cc00a62b9,0.64,0.36,euclidiano,baricentro,False,False,,20261207
+panel_044,PA,64,PA_64_007,6,Lung Opacity,240d4da6-3775-4515-b884-d67bccc47496,be1a004a-5911-4b0f-a431-bf909eed1e60,0.77,0.23,euclidiano,baricentro,False,False,,20261207
+panel_045,PA,64,PA_64_005,4,Lung Opacity,e7f182ac-e84e-4e0a-89f9-be61ea3c66c2,b1aeb5fe-529c-456b-905d-e7c0f37b072c,0.43,0.57,euclidiano,baricentro,False,False,,20261207
+panel_046,AP,224,AP_224_009,8,Lung Opacity,ed09e414-bcdd-4342-aab8-3b286a54facf,664cb381-ccdf-4c19-8a86-a664d402221c,0.61,0.39,euclidiano,baricentro,False,False,,20261207
+panel_047,PA,224,PA_224_026,25,Normal,d2e6461c-fac8-4a66-9819-5a21f4dcbbe3,dfa31b81-2024-403b-816f-20726f9a8bb8,0.71,0.29,baricentro,euclidiano,False,False,,20261207
+panel_048,PA,64,PA_64_029,28,Normal,0623ea89-c89c-4743-b492-55e398de4c9b,91a1fcf4-0f60-4f78-a54d-9ed780eef3a3,0.22,0.78,euclidiano,baricentro,False,False,,20261207
+panel_049,PA,64,PA_64_025,24,Normal,9177da7d-bf6c-4d5c-953a-89270f2d8f97,4794359b-25af-4ed9-859d-3a0bdf1e4868,0.25,0.75,euclidiano,baricentro,False,False,,20261207
+panel_050,PA,224,PA_224_010,9,Lung Opacity,240d4da6-3775-4515-b884-d67bccc47496,3f25e62e-b79f-4cdd-8607-adc010808d4c,0.33,0.67,euclidiano,baricentro,False,False,,20261207
+panel_051,AP,64,AP_64_028,27,Normal,ff47d677-c81f-4847-900b-a2cb12e06c3b,7e88c697-f7b9-47ac-a4b5-412eb9a11253,0.69,0.31,euclidiano,baricentro,False,False,,20261207
+panel_052,AP,224,AP_224_002,1,Lung Opacity,d3d0536b-d0e8-4e2a-a803-03c7d42d454d,3188960a-9044-4c39-b74d-71b289d857d2,0.3,0.7,baricentro,euclidiano,False,False,,20261207
+panel_053,AP,64,AP_64_014,13,No Lung Opacity / Not Normal,5cd6aa0a-1681-4b75-bd21-407ca3fb5229,5f857718-2349-4de0-a0a7-610865c9be52,0.63,0.37,baricentro,euclidiano,False,False,,20261207
+panel_054,PA,64,PA_64_014,13,No Lung Opacity / Not Normal,4f6057bf-0b7d-4f54-bd6b-7dc5e2506ced,5342f3b9-cb1f-498d-8974-8b771e359b7e,0.63,0.37,euclidiano,baricentro,False,False,,20261207
+panel_055,AP,64,AP_64_011,10,No Lung Opacity / Not Normal,5c618118-ee15-4613-81a1-e99c0975f51a,962f2f00-44e9-45b0-8d15-453d6cb7d72c,0.71,0.29,euclidiano,baricentro,False,False,,20261207
+panel_056,PA,64,PA_64_011,10,No Lung Opacity / Not Normal,3359a106-ac44-4b50-9af2-66651271a1dd,8a9ff447-b0f1-4b0a-8185-17e310474b3f,0.71,0.29,baricentro,euclidiano,False,False,,20261207
+panel_057,PA,64,PA_64_030,29,Normal,4477cd9d-b6af-4e33-aea5-687bcd5f446e,4794359b-25af-4ed9-859d-3a0bdf1e4868,0.59,0.41,baricentro,euclidiano,False,False,,20261207
+panel_058,PA,64,PA_64_015,14,No Lung Opacity / Not Normal,cdacf2e4-0ee9-4989-91b3-a2d8ce266414,c42c23a8-14d9-4ea0-8463-aaf13afafdbb,0.74,0.26,baricentro,euclidiano,False,False,,20261207
+panel_059,PA,64,PA_64_026,25,Normal,d2e6461c-fac8-4a66-9819-5a21f4dcbbe3,dfa31b81-2024-403b-816f-20726f9a8bb8,0.71,0.29,euclidiano,baricentro,False,False,,20261207
+panel_060,AP,64,AP_64_010,9,Lung Opacity,27205fb6-5f28-4fc5-a9d8-c6748b97f4f7,38ead95b-c698-4cef-bec8-3f95005484c3,0.33,0.67,euclidiano,baricentro,False,False,,20261207
+panel_061,PA,224,PA_224_018,17,No Lung Opacity / Not Normal,b4da9839-8720-4068-925f-1f7f2234604a,c42c23a8-14d9-4ea0-8463-aaf13afafdbb,0.29,0.71,euclidiano,baricentro,False,False,,20261207
+panel_062,PA,64,PA_64_008,7,Lung Opacity,e6237a2c-514c-477b-8e79-727ebb9436a3,b7bee95b-ea79-46de-ac78-94ff8328a274,0.68,0.32,euclidiano,baricentro,False,False,,20261207
+panel_063,AP,64,AP_64_018,17,No Lung Opacity / Not Normal,c164b17b-aff8-484f-9d9e-dde2932d8df9,ca188066-2e01-4ca4-8741-5d85b564e7d4,0.29,0.71,euclidiano,baricentro,False,False,,20261207
+panel_064,AP,64,AP_64_002,1,Lung Opacity,d3d0536b-d0e8-4e2a-a803-03c7d42d454d,3188960a-9044-4c39-b74d-71b289d857d2,0.3,0.7,euclidiano,baricentro,False,False,,20261207
+panel_065,AP,224,AP_224_007,6,Lung Opacity,27205fb6-5f28-4fc5-a9d8-c6748b97f4f7,a83f3266-8fe1-4d4f-86a9-94ee9b7e8c4a,0.77,0.23,euclidiano,baricentro,True,True,AP_224_007,20261207
+panel_066,PA,64,PA_64_023,22,Normal,5dd07392-17c0-4b6b-b1db-4213bd37fd8e,a9703aff-6dab-484f-a9d7-7c7fa4d10e21,0.29,0.71,baricentro,euclidiano,False,False,,20261207
+panel_067,AP,224,AP_224_004,3,Lung Opacity,333b7a3b-2d48-4926-9498-3e6b30239ab2,0953df2c-f969-4fa1-a872-022475ecd5ef,0.38,0.62,baricentro,euclidiano,False,False,,20261207
+panel_068,AP,64,AP_64_010,9,Lung Opacity,27205fb6-5f28-4fc5-a9d8-c6748b97f4f7,38ead95b-c698-4cef-bec8-3f95005484c3,0.33,0.67,baricentro,euclidiano,True,True,AP_64_010,20261207
+panel_069,AP,224,AP_224_026,25,Normal,e4c7e8b1-c421-4360-9874-a12c70a95a76,ff47d677-c81f-4847-900b-a2cb12e06c3b,0.71,0.29,baricentro,euclidiano,False,False,,20261207
+panel_070,AP,64,AP_64_001,0,Lung Opacity,5b19a5a1-d627-495e-80dd-c367f34a448c,38ead95b-c698-4cef-bec8-3f95005484c3,0.69,0.31,euclidiano,baricentro,False,False,,20261207
+panel_071,AP,64,AP_64_009,8,Lung Opacity,ed09e414-bcdd-4342-aab8-3b286a54facf,664cb381-ccdf-4c19-8a86-a664d402221c,0.61,0.39,baricentro,euclidiano,False,False,,20261207
+panel_072,AP,224,AP_224_019,18,No Lung Opacity / Not Normal,b3f23c40-45c2-4289-b68b-9e367441a9a0,e3cb6f09-9cef-4faf-a8d8-58a51d657cd0,0.23,0.77,euclidiano,baricentro,False,False,,20261207
+panel_073,AP,224,AP_224_022,21,Normal,7e88c697-f7b9-47ac-a4b5-412eb9a11253,bd59abda-3e57-4be0-9140-22c8f6de8c3c,0.71,0.29,baricentro,euclidiano,False,False,,20261207
+panel_074,AP,64,AP_64_012,11,No Lung Opacity / Not Normal,0e9d2259-5faa-4000-969c-f4d25d4eed0d,8c9505df-3aea-4fa0-a21d-333430e31882,0.59,0.41,baricentro,euclidiano,False,False,,20261207
+panel_075,PA,224,PA_224_020,19,No Lung Opacity / Not Normal,4f6057bf-0b7d-4f54-bd6b-7dc5e2506ced,5342f3b9-cb1f-498d-8974-8b771e359b7e,0.43,0.57,euclidiano,baricentro,False,False,,20261207
+panel_076,AP,224,AP_224_008,7,Lung Opacity,d3d0536b-d0e8-4e2a-a803-03c7d42d454d,73d61528-0457-4796-9ccf-6d23f76bdd73,0.68,0.32,baricentro,euclidiano,True,True,AP_224_008,20261207
+panel_077,PA,224,PA_224_004,3,Lung Opacity,3cfaf293-a1a0-4130-b994-ad3df8a4008c,085a6486-c3b3-4ca2-80f1-be07d23e853b,0.38,0.62,baricentro,euclidiano,False,False,,20261207
+panel_078,AP,224,AP_224_030,29,Normal,3f5b6009-5a85-4778-85e2-c7579e00d1f2,3fed70c7-62b7-415b-8d16-696b59b0e4ec,0.59,0.41,euclidiano,baricentro,True,True,AP_224_030,20261207
+panel_079,AP,224,AP_224_027,26,Normal,0523a43b-64f4-4ffb-81dd-1e6be8009178,68f722e5-6b7c-44f9-9224-079cc00a62b9,0.64,0.36,euclidiano,baricentro,False,False,,20261207
+panel_080,PA,224,PA_224_009,8,Lung Opacity,e77e8d88-11e5-4d15-8dfb-abcd5c09c9f0,b1aeb5fe-529c-456b-905d-e7c0f37b072c,0.61,0.39,euclidiano,baricentro,False,False,,20261207
+panel_081,AP,224,AP_224_011,10,No Lung Opacity / Not Normal,5c618118-ee15-4613-81a1-e99c0975f51a,962f2f00-44e9-45b0-8d15-453d6cb7d72c,0.71,0.29,baricentro,euclidiano,False,False,,20261207
+panel_082,AP,64,AP_64_023,22,Normal,4f81a1d0-73de-4203-aa75-b324441e9fca,cd48389f-d5e7-4f7e-b0e0-dda7a74b9445,0.29,0.71,baricentro,euclidiano,False,False,,20261207
+panel_083,PA,64,PA_64_018,17,No Lung Opacity / Not Normal,b4da9839-8720-4068-925f-1f7f2234604a,c42c23a8-14d9-4ea0-8463-aaf13afafdbb,0.29,0.71,baricentro,euclidiano,False,False,,20261207
+panel_084,AP,64,AP_64_004,3,Lung Opacity,333b7a3b-2d48-4926-9498-3e6b30239ab2,0953df2c-f969-4fa1-a872-022475ecd5ef,0.38,0.62,euclidiano,baricentro,False,False,,20261207
+panel_085,PA,224,PA_224_013,12,No Lung Opacity / Not Normal,a3a3ff82-f299-42de-9807-c5272ba6ef9f,ae7c9cc5-a94c-4ba4-8818-da6237ef8945,0.69,0.31,euclidiano,baricentro,False,False,,20261207
+panel_086,PA,64,PA_64_010,9,Lung Opacity,240d4da6-3775-4515-b884-d67bccc47496,3f25e62e-b79f-4cdd-8607-adc010808d4c,0.33,0.67,baricentro,euclidiano,False,False,,20261207
+panel_087,PA,224,PA_224_015,14,No Lung Opacity / Not Normal,cdacf2e4-0ee9-4989-91b3-a2d8ce266414,c42c23a8-14d9-4ea0-8463-aaf13afafdbb,0.74,0.26,euclidiano,baricentro,False,False,,20261207
+panel_088,AP,64,AP_64_016,15,No Lung Opacity / Not Normal,e3cb6f09-9cef-4faf-a8d8-58a51d657cd0,e044346f-eaa2-4bce-a924-e02e1b003c18,0.51,0.49,baricentro,euclidiano,False,False,,20261207
+panel_089,AP,64,AP_64_015,14,No Lung Opacity / Not Normal,d44a5752-b879-421a-9a0b-1df0a238db7f,ca188066-2e01-4ca4-8741-5d85b564e7d4,0.74,0.26,baricentro,euclidiano,False,False,,20261207
+panel_090,PA,224,PA_224_030,29,Normal,4477cd9d-b6af-4e33-aea5-687bcd5f446e,4794359b-25af-4ed9-859d-3a0bdf1e4868,0.59,0.41,euclidiano,baricentro,False,False,,20261207
+panel_091,AP,64,AP_64_029,28,Normal,0523a43b-64f4-4ffb-81dd-1e6be8009178,bd59abda-3e57-4be0-9140-22c8f6de8c3c,0.22,0.78,euclidiano,baricentro,False,False,,20261207
+panel_092,AP,64,AP_64_013,12,No Lung Opacity / Not Normal,a30453a6-9691-4358-a212-fd2d7a12cb0d,b3f23c40-45c2-4289-b68b-9e367441a9a0,0.69,0.31,baricentro,euclidiano,False,False,,20261207
+panel_093,PA,224,PA_224_028,27,Normal,dfa31b81-2024-403b-816f-20726f9a8bb8,79d6e398-6ee6-4c5a-b924-a082d3c1cce9,0.69,0.31,euclidiano,baricentro,False,False,,20261207
+panel_094,PA,224,PA_224_024,23,Normal,bc749ca9-15cb-4cad-9e99-06685f803507,d0fee7f3-1d7e-436f-b294-316c06ab88f4,0.21,0.79,baricentro,euclidiano,False,False,,20261207
+panel_095,PA,224,PA_224_016,15,No Lung Opacity / Not Normal,dd6d280d-6a59-4344-9311-d317defe282b,d9c8036f-9942-4b13-b35a-1318336ec283,0.51,0.49,euclidiano,baricentro,False,False,,20261207
+panel_096,PA,64,PA_64_028,27,Normal,dfa31b81-2024-403b-816f-20726f9a8bb8,79d6e398-6ee6-4c5a-b924-a082d3c1cce9,0.69,0.31,euclidiano,baricentro,False,False,,20261207
+panel_097,PA,224,PA_224_011,10,No Lung Opacity / Not Normal,3359a106-ac44-4b50-9af2-66651271a1dd,8a9ff447-b0f1-4b0a-8185-17e310474b3f,0.71,0.29,baricentro,euclidiano,False,False,,20261207
+panel_098,AP,224,AP_224_018,17,No Lung Opacity / Not Normal,c164b17b-aff8-484f-9d9e-dde2932d8df9,ca188066-2e01-4ca4-8741-5d85b564e7d4,0.29,0.71,baricentro,euclidiano,False,False,,20261207
+panel_099,PA,64,PA_64_004,3,Lung Opacity,3cfaf293-a1a0-4130-b994-ad3df8a4008c,085a6486-c3b3-4ca2-80f1-be07d23e853b,0.38,0.62,euclidiano,baricentro,False,False,,20261207
+panel_100,AP,224,AP_224_007,6,Lung Opacity,27205fb6-5f28-4fc5-a9d8-c6748b97f4f7,a83f3266-8fe1-4d4f-86a9-94ee9b7e8c4a,0.77,0.23,baricentro,euclidiano,False,False,,20261207
+panel_101,PA,224,PA_224_025,24,Normal,9177da7d-bf6c-4d5c-953a-89270f2d8f97,4794359b-25af-4ed9-859d-3a0bdf1e4868,0.25,0.75,euclidiano,baricentro,False,False,,20261207
+panel_102,AP,64,AP_64_003,2,Lung Opacity,bfb26523-d1cf-4876-8ca7-23f7050a6f76,0ac2fb38-efab-454a-971e-d8349b8ad28d,0.66,0.34,baricentro,euclidiano,False,False,,20261207
+panel_103,AP,64,AP_64_005,4,Lung Opacity,fef7b294-017c-4491-9e57-119086855785,664cb381-ccdf-4c19-8a86-a664d402221c,0.43,0.57,baricentro,euclidiano,False,False,,20261207
+panel_104,AP,64,AP_64_030,29,Normal,3f5b6009-5a85-4778-85e2-c7579e00d1f2,3fed70c7-62b7-415b-8d16-696b59b0e4ec,0.59,0.41,baricentro,euclidiano,False,False,,20261207
+panel_105,PA,64,PA_64_024,23,Normal,bc749ca9-15cb-4cad-9e99-06685f803507,d0fee7f3-1d7e-436f-b294-316c06ab88f4,0.21,0.79,baricentro,euclidiano,False,False,,20261207
+panel_106,AP,64,AP_64_006,5,Lung Opacity,ed09e414-bcdd-4342-aab8-3b286a54facf,0bd68d89-6a56-4b5e-b2f5-1be2d3665f97,0.79,0.21,baricentro,euclidiano,False,False,,20261207
+panel_107,PA,64,PA_64_017,16,No Lung Opacity / Not Normal,0c7f863b-b14d-4a57-880a-a7d75c00ac7d,0c1badbd-7eb5-4537-ac84-963021a9f23e,0.76,0.24,euclidiano,baricentro,False,False,,20261207
+panel_108,AP,64,AP_64_023,22,Normal,4f81a1d0-73de-4203-aa75-b324441e9fca,cd48389f-d5e7-4f7e-b0e0-dda7a74b9445,0.29,0.71,euclidiano,baricentro,True,True,AP_64_023,20261207
+panel_109,PA,224,PA_224_023,22,Normal,5dd07392-17c0-4b6b-b1db-4213bd37fd8e,a9703aff-6dab-484f-a9d7-7c7fa4d10e21,0.29,0.71,baricentro,euclidiano,False,False,,20261207
+panel_110,PA,224,PA_224_001,0,Lung Opacity,489a175a-4c5c-4b7f-8fdc-cd8514404dbe,3f25e62e-b79f-4cdd-8607-adc010808d4c,0.69,0.31,euclidiano,baricentro,False,False,,20261207
+panel_111,AP,224,AP_224_020,19,No Lung Opacity / Not Normal,5cd6aa0a-1681-4b75-bd21-407ca3fb5229,5f857718-2349-4de0-a0a7-610865c9be52,0.43,0.57,euclidiano,baricentro,False,False,,20261207
+panel_112,AP,224,AP_224_015,14,No Lung Opacity / Not Normal,d44a5752-b879-421a-9a0b-1df0a238db7f,ca188066-2e01-4ca4-8741-5d85b564e7d4,0.74,0.26,baricentro,euclidiano,False,False,,20261207
+panel_113,AP,64,AP_64_019,18,No Lung Opacity / Not Normal,b3f23c40-45c2-4289-b68b-9e367441a9a0,e3cb6f09-9cef-4faf-a8d8-58a51d657cd0,0.23,0.77,euclidiano,baricentro,False,False,,20261207
+panel_114,PA,64,PA_64_019,18,No Lung Opacity / Not Normal,ae7c9cc5-a94c-4ba4-8818-da6237ef8945,dd6d280d-6a59-4344-9311-d317defe282b,0.23,0.77,baricentro,euclidiano,False,False,,20261207
+panel_115,AP,64,AP_64_007,6,Lung Opacity,27205fb6-5f28-4fc5-a9d8-c6748b97f4f7,a83f3266-8fe1-4d4f-86a9-94ee9b7e8c4a,0.77,0.23,euclidiano,baricentro,False,False,,20261207
+panel_116,AP,224,AP_224_023,22,Normal,4f81a1d0-73de-4203-aa75-b324441e9fca,cd48389f-d5e7-4f7e-b0e0-dda7a74b9445,0.29,0.71,baricentro,euclidiano,False,False,,20261207
+panel_117,AP,64,AP_64_025,24,Normal,9fa50949-d641-4a97-b205-72f750a0b651,3fed70c7-62b7-415b-8d16-696b59b0e4ec,0.25,0.75,baricentro,euclidiano,False,False,,20261207
+panel_118,PA,64,PA_64_001,0,Lung Opacity,489a175a-4c5c-4b7f-8fdc-cd8514404dbe,3f25e62e-b79f-4cdd-8607-adc010808d4c,0.69,0.31,baricentro,euclidiano,False,False,,20261207
+panel_119,PA,64,PA_64_021,20,Normal,5fa666d0-e617-46a3-b46b-1e7dfe13cac9,aaf2b2bf-1be7-4247-94d4-d899da6c263c,0.59,0.41,euclidiano,baricentro,True,True,PA_64_021,20261207
+panel_120,PA,224,PA_224_019,18,No Lung Opacity / Not Normal,ae7c9cc5-a94c-4ba4-8818-da6237ef8945,dd6d280d-6a59-4344-9311-d317defe282b,0.23,0.77,euclidiano,baricentro,False,False,,20261207
+panel_121,AP,224,AP_224_001,0,Lung Opacity,5b19a5a1-d627-495e-80dd-c367f34a448c,38ead95b-c698-4cef-bec8-3f95005484c3,0.69,0.31,euclidiano,baricentro,False,False,,20261207
+panel_122,PA,64,PA_64_009,8,Lung Opacity,e77e8d88-11e5-4d15-8dfb-abcd5c09c9f0,b1aeb5fe-529c-456b-905d-e7c0f37b072c,0.61,0.39,euclidiano,baricentro,False,False,,20261207
+panel_123,AP,64,AP_64_017,16,No Lung Opacity / Not Normal,579cf15d-2b88-48f4-a4b1-f851194359d3,422d2b91-c81a-4fd3-bd66-058c608a8917,0.76,0.24,baricentro,euclidiano,False,False,,20261207
+panel_124,PA,64,PA_64_016,15,No Lung Opacity / Not Normal,dd6d280d-6a59-4344-9311-d317defe282b,d9c8036f-9942-4b13-b35a-1318336ec283,0.51,0.49,baricentro,euclidiano,False,False,,20261207
+panel_125,AP,224,AP_224_013,12,No Lung Opacity / Not Normal,a30453a6-9691-4358-a212-fd2d7a12cb0d,b3f23c40-45c2-4289-b68b-9e367441a9a0,0.69,0.31,euclidiano,baricentro,False,False,,20261207
+panel_126,AP,224,AP_224_021,20,Normal,5d891e1c-08bc-4def-a56d-5748cbdc6d34,ce400bab-2f5f-4ae6-9a1d-8fbc6db63395,0.59,0.41,euclidiano,baricentro,False,False,,20261207
+panel_127,PA,64,PA_64_002,1,Lung Opacity,e6237a2c-514c-477b-8e79-727ebb9436a3,30d44656-0af9-4870-b43c-f83de6cd8f2e,0.3,0.7,baricentro,euclidiano,False,False,,20261207
+panel_128,PA,224,PA_224_005,4,Lung Opacity,e7f182ac-e84e-4e0a-89f9-be61ea3c66c2,b1aeb5fe-529c-456b-905d-e7c0f37b072c,0.43,0.57,euclidiano,baricentro,False,False,,20261207
+panel_129,PA,64,PA_64_002,1,Lung Opacity,e6237a2c-514c-477b-8e79-727ebb9436a3,30d44656-0af9-4870-b43c-f83de6cd8f2e,0.3,0.7,euclidiano,baricentro,True,True,PA_64_002,20261207
+panel_130,PA,224,PA_224_006,5,Lung Opacity,e77e8d88-11e5-4d15-8dfb-abcd5c09c9f0,1d7876e7-2229-41a4-b6f5-0ead284ed611,0.79,0.21,euclidiano,baricentro,False,False,,20261207
